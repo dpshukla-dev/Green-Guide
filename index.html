@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Recycling Guide</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header and navigation -->
+    <header>
+        <div class="logo">♻ GreenGuide</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#materials">Materials</a>
+            <a href="#centres">Centres</a>
+            <a href="#faq">FAQs</a>
+            <a href="#admin">Admin</a>
+        </nav>
+    </header>
+
+    <!-- Main introduction -->
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <p class="tagline">SMALL STEPS • CLEANER PLANET</p>
+            <h1>Recycle right.<br>Make a difference.</h1>
+            <p>Find simple ways to recycle everyday items and learn where common waste belongs.</p>
+            <a class="button" href="#materials">Explore materials</a>
+        </div>
+        <div class="hero-art">
+            <div class="recycle-symbol">♻</div>
+            <p>Reuse • Reduce • Recycle</p>
+        </div>
+    </section>
+
+    <!-- Material guide -->
+    <main>
+        <section class="section" id="materials">
+            <div class="section-heading">
+                <h2>What can you recycle?</h2>
+                <p>Choose a material to see a few basic disposal tips.</p>
+            </div>
+
+            <!-- Search box is visual only because this project uses HTML and CSS -->
+            <div class="search-box">
+                <span>⌕</span>
+                <input type="text" placeholder="Search materials (example: paper)" aria-label="Search materials">
+                <button type="button">Search</button>
+            </div>
+            <p class="note">Note: The search box is a sample design. Searching requires JavaScript, which is not used in this project.</p>
+
+            <div class="cards">
+                <article class="card">
+                    <div class="card-icon paper">📄</div>
+                    <h3>Paper & Cardboard</h3>
+                    <p>Keep paper dry and remove food stains. Flatten cardboard boxes before recycling.</p>
+                    <span class="label">Dry waste</span>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon plastic">🧴</div>
+                    <h3>Plastic</h3>
+                    <p>Empty containers, rinse them if possible, and check local recycling rules.</p>
+                    <span class="label">Clean containers</span>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon glass">🍾</div>
+                    <h3>Glass</h3>
+                    <p>Separate bottles and jars. Handle broken glass carefully and follow local rules.</p>
+                    <span class="label">Glass items</span>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon metal">🥫</div>
+                    <h3>Metal</h3>
+                    <p>Empty cans and tins. Rinse off leftover food and place them with recyclable metal.</p>
+                    <span class="label">Cans & tins</span>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon e-waste">🔋</div>
+                    <h3>E-waste</h3>
+                    <p>Do not put batteries or electronics in regular bins. Take them to an authorised collection point.</p>
+                    <span class="label">Special collection</span>
+                </article>
+
+                <article class="card">
+                    <div class="card-icon organic">🍃</div>
+                    <h3>Organic Waste</h3>
+                    <p>Fruit and vegetable scraps can often be composted. Keep plastic out of compost.</p>
+                    <span class="label">Compost</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- Recycling locations -->
+        <section class="section locations" id="centres">
+            <div class="section-heading">
+                <h2>Recycling collection points</h2>
+                <p>Example locations for a college/locality project. Replace these with verified local details.</p>
+            </div>
+            <div class="location-list">
+                <div class="location">
+                    <div class="location-mark">📍</div>
+                    <div>
+                        <h3>Campus Recycling Corner</h3>
+                        <p>Near the main gate • Paper, plastic and metal</p>
+                    </div>
+                    <span class="hours">Daily</span>
+                </div>
+                <div class="location">
+                    <div class="location-mark">📍</div>
+                    <div>
+                        <h3>Community Waste Collection Centre</h3>
+                        <p>Community centre • Dry waste and recyclable packaging</p>
+                    </div>
+                    <span class="hours">Mon–Sat</span>
+                </div>
+                <div class="location">
+                    <div class="location-mark">📍</div>
+                    <div>
+                        <h3>E-waste Drop Box</h3>
+                        <p>Admin office • Batteries and small electronic items</p>
+                    </div>
+                    <span class="hours">Office hours</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Frequently asked questions -->
+        <section class="section faq" id="faq">
+            <div class="section-heading">
+                <h2>Frequently asked questions</h2>
+                <p>Quick answers to common recycling questions.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Should recyclable items be clean?</h3>
+                <p>Yes. Empty and rinse containers when practical. Food residue can affect recycling.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Can all plastics be recycled?</h3>
+                <p>No. Recycling rules vary by location, so check the instructions of your collection centre.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Where should batteries go?</h3>
+                <p>Use a dedicated battery or e-waste collection point instead of a regular household bin.</p>
+            </div>
+        </section>
+
+
+        <!-- Admin panel: design demonstration only -->
+        <section class="section admin" id="admin">
+            <div class="section-heading">
+                <h2>Admin Panel</h2>
+                <p>Manage recycling guide information from one place. This is a static HTML/CSS demo.</p>
+            </div>
+
+            <div class="admin-stats">
+                <div class="stat-card">
+                    <span class="stat-number">06</span>
+                    <span class="stat-name">Materials Listed</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">03</span>
+                    <span class="stat-name">Collection Points</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">03</span>
+                    <span class="stat-name">FAQs Published</span>
+                </div>
+            </div>
+
+            <div class="admin-layout">
+                <div class="admin-menu">
+                    <h3>Admin Menu</h3>
+                    <a href="#admin-materials">Manage Materials</a>
+                    <a href="#admin-centres">Manage Centres</a>
+                    <a href="#admin-faqs">Manage FAQs</a>
+                </div>
+
+                <div class="admin-content">
+                    <div class="admin-form" id="admin-materials">
+                        <h3>Add / Edit Material</h3>
+                        <form>
+                            <label for="material-name">Material name</label>
+                            <input type="text" id="material-name" placeholder="e.g. Paper">
+
+                            <label for="material-type">Category</label>
+                            <select id="material-type">
+                                <option>Choose category</option>
+                                <option>Dry Waste</option>
+                                <option>Plastic</option>
+                                <option>Glass</option>
+                                <option>Metal</option>
+                                <option>E-waste</option>
+                                <option>Organic Waste</option>
+                            </select>
+
+                            <label for="material-tip">Disposal instructions</label>
+                            <textarea id="material-tip" rows="3" placeholder="Write simple recycling instructions..."></textarea>
+
+                            <button type="button" class="admin-button">Save Material</button>
+                        </form>
+                    </div>
+
+                    <div class="admin-table-wrap">
+                        <h3>Current Materials</h3>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Material</th>
+                                    <th>Category</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Paper</td><td>Dry Waste</td><td><a href="#admin-materials">Edit</a></td></tr>
+                                <tr><td>Plastic</td><td>Plastic</td><td><a href="#admin-materials">Edit</a></td></tr>
+                                <tr><td>Glass</td><td>Glass</td><td><a href="#admin-materials">Edit</a></td></tr>
+                                <tr><td>Metal</td><td>Metal</td><td><a href="#admin-materials">Edit</a></td></tr>
+                                <tr><td>E-waste</td><td>E-waste</td><td><a href="#admin-materials">Edit</a></td></tr>
+                                <tr><td>Organic</td><td>Organic Waste</td><td><a href="#admin-materials">Edit</a></td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="admin-form" id="admin-centres">
+                        <h3>Manage Collection Centres</h3>
+                        <form>
+                            <label for="centre-name">Centre name</label>
+                            <input type="text" id="centre-name" placeholder="Enter collection centre name">
+
+                            <label for="centre-address">Location / address</label>
+                            <input type="text" id="centre-address" placeholder="Enter location">
+
+                            <label for="centre-items">Items accepted</label>
+                            <input type="text" id="centre-items" placeholder="e.g. Paper, plastic and metal">
+
+                            <button type="button" class="admin-button">Add Centre</button>
+                        </form>
+                    </div>
+
+                    <div class="admin-form" id="admin-faqs">
+                        <h3>Manage Frequently Asked Questions</h3>
+                        <form>
+                            <label for="faq-question">Question</label>
+                            <input type="text" id="faq-question" placeholder="Enter a question">
+
+                            <label for="faq-answer">Answer</label>
+                            <textarea id="faq-answer" rows="3" placeholder="Enter the answer"></textarea>
+
+                            <button type="button" class="admin-button">Add FAQ</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <p class="admin-note">Demo note: Admin forms and Edit links are examples. Without JavaScript or a backend, changes are not saved.</p>
+        </section>
+
+        <!-- Simple reminder panel -->
+        <section class="reminder">
+            <h2>Remember the 3 Rs</h2>
+            <div class="three-rs">
+                <div><strong>Reduce</strong><span>Use less and avoid waste.</span></div>
+                <div><strong>Reuse</strong><span>Use items again when possible.</span></div>
+                <div><strong>Recycle</strong><span>Sort materials correctly.</span></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>GreenGuide • Student Project</p>
+        <p>Made to encourage responsible waste disposal.</p>
+    </footer>
+</body>
+</html>
